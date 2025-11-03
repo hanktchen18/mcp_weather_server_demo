@@ -1,0 +1,15 @@
+{
+    "mcpServers": {        
+        "weather": {
+            "command": "/Users/hankchen/.pyenv/versions/3.10.0/bin/uv",
+            "args": [
+            "run",
+            "--with",
+            "mcp[cli]",
+            "mcp",
+            "run",
+            "/Users/hankchen/Documents/GitHub/MCP_server/mcp_server/server/weather.py"
+            ]
+        }
+    }
+}
