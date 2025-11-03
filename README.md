@@ -1,4 +1,4 @@
-# MCP Weather Server
+# MCP Weather Server Demo
 
 This is a **Model Context Protocol (MCP) Server** application.
 
